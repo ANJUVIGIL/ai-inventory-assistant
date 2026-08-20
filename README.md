@@ -2,7 +2,7 @@
 
 A compact portfolio project demonstrating a retrieval-augmented generation (RAG) workflow and multi-agent orchestration in a retail inventory scenario.
 
-**Live demo:** https://ai-inventory-assistant.vigilwilson88.chatgpt.site
+**Live demo:** **Live demo:** https://ai-inventory-assistant.vercel.app
 
 ## What it demonstrates
 
@@ -30,7 +30,7 @@ I designed the RAG flow, prepared the sample retail knowledge base, implemented 
 
 ## Technology
 
-TypeScript, React, Vinext/Next-compatible routing, Gemini API, Cloudflare Workers deployment.
+TypeScript, React, Next.js, Gemini API, and Vercel deployment.
 
 ## Privacy
 
