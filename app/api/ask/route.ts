@@ -1,4 +1,4 @@
-import { env } from "cloudflare:workers";
+
 
 type Doc = { id: string; title: string; text: string };
 type ScoredDoc = Doc & { score: number };
@@ -59,8 +59,7 @@ export async function POST(request: Request) {
   if (!question) return Response.json({ error: "Question is required." }, { status: 400 });
   const sources = retrieve(question);
   const context = sources.map((s) => `[${s.id}] ${s.text}`).join("\n");
-  const apiKey = (env as unknown as { GEMINI_API_KEY?: string }).GEMINI_API_KEY;
-
+const apiKey = process.env.GEMINI_API_KEY;
   let answer: string;
   let inventoryOutput: string;
   let promotionOutput: string;
